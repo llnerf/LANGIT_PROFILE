@@ -1,0 +1,193 @@
+﻿@page
+@model LANGIT_PROFILE.Pages.PortfolioModel
+
+@{
+    ViewData["Title"] = "Portfolio";
+}
+
+<section class="page-heading">
+    <span class="section-label">MY CREATIVE WORK</span>
+    <h1>My <span class="gradient-text">Portfolio</span></h1>
+    <p>A collection of projects, experiments, and applications I have developed.</p>
+</section>
+
+<section class="portfolio-intro glass-card">
+    <div>
+        <span class="section-label">PROJECT SHOWCASE</span>
+        <h2>Ideas transformed into projects.</h2>
+        <p>
+            Every project is an opportunity to practice programming,
+            explore technologies, and improve my development skills.
+        </p>
+    </div>
+    <div class="portfolio-symbol">⌘</div>
+</section>
+
+<section class="portfolio-section">
+    <div class="section-heading">
+        <div>
+            <span class="section-label">SELECTED WORKS</span>
+            <h2>Featured Projects</h2>
+        </div>
+    </div>
+
+    <div class="portfolio-grid">
+
+        <article class="project-card glass-card">
+            <div class="project-image project-blue">
+                <span>🎵</span>
+                <small>MUSIC APPLICATION</small>
+            </div>
+            <div class="project-content">
+                <span class="project-category">MOBILE DEVELOPMENT</span>
+                <h3>PulseBeat</h3>
+                <p>
+                    A music application concept with song browsing,
+                    artist collections, albums, playlists, and a music player.
+                </p>
+                <div class="project-tags">
+                    <span>C#</span>
+                    <span>.NET MAUI</span>
+                    <span>XAML</span>
+                    <span>MVVM</span>
+                </div>
+                <div class="project-footer">
+                    <span class="project-status">Personal Project</span>
+                    <a asp-page="/Contact">Ask About Project ↗</a>
+                </div>
+            </div>
+        </article>
+
+        <article class="project-card glass-card">
+            <div class="project-image project-purple">
+                <span>🎬</span>
+                <small>STREAMING PLATFORM</small>
+            </div>
+            <div class="project-content">
+                <span class="project-category">WEB DEVELOPMENT</span>
+                <h3>Animedia</h3>
+                <p>
+                    A streaming platform concept featuring anime discovery,
+                    content categories, user accounts, and a modern interface.
+                </p>
+                <div class="project-tags">
+                    <span>Next.js</span>
+                    <span>React</span>
+                    <span>TypeScript</span>
+                    <span>Supabase</span>
+                </div>
+                <div class="project-footer">
+                    <span class="project-status">Personal Project</span>
+                    <a asp-page="/Contact">Ask About Project ↗</a>
+                </div>
+            </div>
+        </article>
+
+        <article class="project-card glass-card">
+            <div class="project-image project-cyan">
+                <span>📚</span>
+                <small>COLLECTION APPLICATION</small>
+            </div>
+            <div class="project-content">
+                <span class="project-category">MOBILE DEVELOPMENT</span>
+                <h3>Anime Gallery</h3>
+                <p>
+                    A character gallery application with browsing,
+                    search, character details, and favorites.
+                </p>
+                <div class="project-tags">
+                    <span>C#</span>
+                    <span>.NET MAUI</span>
+                    <span>XAML</span>
+                </div>
+                <div class="project-footer">
+                    <span class="project-status">Academic Project</span>
+                    <a asp-page="/Contact">Ask About Project ↗</a>
+                </div>
+            </div>
+        </article>
+
+        <article class="project-card glass-card">
+            <div class="project-image project-orange">
+                <span>🔎</span>
+                <small>INFORMATION SYSTEM</small>
+            </div>
+            <div class="project-content">
+                <span class="project-category">WEB DEVELOPMENT</span>
+                <h3>ACT Lost and Found</h3>
+                <p>
+                    A lost-and-found system concept designed to help
+                    students organize and browse reported lost and found items.
+                </p>
+                <div class="project-tags">
+                    <span>HTML</span>
+                    <span>JavaScript</span>
+                    <span>Tailwind CSS</span>
+                </div>
+                <div class="project-footer">
+                    <span class="project-status">Academic Project</span>
+                    <a asp-page="/Contact">Ask About Project ↗</a>
+                </div>
+            </div>
+        </article>
+
+        <article class="project-card glass-card">
+            <div class="project-image project-green">
+                <span>✈️</span>
+                <small>TRAVEL DASHBOARD</small>
+            </div>
+            <div class="project-content">
+                <span class="project-category">WEB DEVELOPMENT</span>
+                <h3>FlyScope</h3>
+                <p>
+                    A travel dashboard concept for displaying bookings,
+                    destinations, and travel information.
+                </p>
+                <div class="project-tags">
+                    <span>HTML</span>
+                    <span>JavaScript</span>
+                    <span>Tailwind CSS</span>
+                </div>
+                <div class="project-footer">
+                    <span class="project-status">Academic Project</span>
+                    <a asp-page="/Contact">Ask About Project ↗</a>
+                </div>
+            </div>
+        </article>
+
+        <article class="project-card glass-card">
+            <div class="project-image project-pink">
+                <span>🔄</span>
+                <small>UTILITY APPLICATION</small>
+            </div>
+            <div class="project-content">
+                <span class="project-category">MOBILE DEVELOPMENT</span>
+                <h3>MAUI Converter</h3>
+                <p>
+                    A unit conversion application concept for converting
+                    length, mass, volume, temperature, and energy.
+                </p>
+                <div class="project-tags">
+                    <span>C#</span>
+                    <span>.NET MAUI</span>
+                    <span>MVVM</span>
+                </div>
+                <div class="project-footer">
+                    <span class="project-status">Academic Project</span>
+                    <a asp-page="/Contact">Ask About Project ↗</a>
+                </div>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+<section class="portfolio-bottom glass-card">
+    <span class="section-label">HAVE A PROJECT IN MIND?</span>
+    <h2>Let's create something meaningful.</h2>
+    <p>
+        I'm always interested in learning new technologies
+        and exploring creative development ideas.
+    </p>
+    <a asp-page="/Contact" class="neon-button">Contact Me ↗</a>
+</section>

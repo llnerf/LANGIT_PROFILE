@@ -1,0 +1,132 @@
+﻿@page
+@model LANGIT_PROFILE.Pages.ContactModel
+
+@{
+    ViewData["Title"] = "Contact";
+}
+
+<section class="page-heading">
+    <span class="section-label">GET IN TOUCH</span>
+    <h1>Contact <span class="gradient-text">Me</span></h1>
+    <p>Have a question, idea, or project? Feel free to reach out.</p>
+</section>
+
+<section class="contact-intro glass-card">
+    <div>
+        <span class="section-label">LET'S CONNECT</span>
+        <h2>Let's start a conversation.</h2>
+        <p>
+            I'm always interested in learning, collaborating,
+            and connecting with people who share an interest in technology.
+        </p>
+    </div>
+    <div class="contact-symbol">✉</div>
+</section>
+
+<section class="contact-layout">
+
+    <div class="contact-information">
+        <div class="section-heading">
+            <div>
+                <span class="section-label">CONTACT DETAILS</span>
+                <h2>Find Me Here</h2>
+            </div>
+        </div>
+
+        <div class="contact-info-card glass-card">
+            <div class="contact-icon">📧</div>
+            <div>
+                <small>Email Address</small>
+                <h3>langitlawrence3@gmail.com</h3>
+                <p>Email for inquiries.</p>
+            </div>
+        </div>
+
+        <div class="contact-info-card glass-card">
+            <div class="contact-icon">📍</div>
+            <div>
+                <small>Location</small>
+                <h3>Philippines</h3>
+                <p>Asian College of Technology</p>
+            </div>
+        </div>
+
+        <div class="contact-info-card glass-card">
+            <div class="contact-icon">🎓</div>
+            <div>
+                <small>Education</small>
+                <h3>BS Information Technology</h3>
+                <p>Asian College of Technology</p>
+            </div>
+        </div>
+
+        <div class="social-contact glass-card">
+            <h3>Connect With Me</h3>
+            <p>Find my profiles on these platforms.</p>
+
+            <div class="social-links">
+                <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook ↗</a>
+                <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="contact-form-container glass-card">
+        <span class="section-label">SEND A MESSAGE</span>
+        <h2>Get in Touch</h2>
+        <p class="contact-form-description">
+            Complete the form below to prepare your message.
+        </p>
+
+        @if (!string.IsNullOrEmpty(Model.SuccessMessage))
+        {
+            <div class="form-success">
+                @Model.SuccessMessage
+            </div>
+        }
+
+        <form method="post">
+            <div asp-validation-summary="ModelOnly" class="validation-message"></div>
+
+            <div class="form-group">
+                <label asp-for="ContactInput.Name">Your Name</label>
+                <input asp-for="ContactInput.Name" placeholder="Enter your name" />
+                <span asp-validation-for="ContactInput.Name" class="field-error"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="ContactInput.Email">Email Address</label>
+                <input asp-for="ContactInput.Email" placeholder="Enter your email" />
+                <span asp-validation-for="ContactInput.Email" class="field-error"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="ContactInput.Subject">Subject</label>
+                <input asp-for="ContactInput.Subject" placeholder="Enter message subject" />
+                <span asp-validation-for="ContactInput.Subject" class="field-error"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="ContactInput.Message">Your Message</label>
+                <textarea asp-for="ContactInput.Message" rows="5" placeholder="Write your message here..."></textarea>
+                <span asp-validation-for="ContactInput.Message" class="field-error"></span>
+            </div>
+
+            <button type="submit" class="neon-button contact-submit">
+                Submit Message ↗
+            </button>
+        </form>
+    </div>
+
+</section>
+
+<section class="contact-bottom glass-card">
+    <span>THANK YOU FOR VISITING</span>
+    <h2>Let's build something great.</h2>
+    <p>Your next idea could be the beginning of something amazing.</p>
+</section>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

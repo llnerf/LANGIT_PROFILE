@@ -1,0 +1,109 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Lawrence Langit</title>
+
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="brand">
+                <span class="brand-icon">✦</span>
+                <span>MY SPACE</span>
+            </div>
+
+            <div class="menu-label">MAIN MENU</div>
+
+            <nav class="sidebar-menu">
+
+                <a asp-page="/Index" class="menu-link">
+                    <span>⌂</span> Home
+                </a>
+
+                <a asp-page="/About" class="menu-link">
+                    <span>♙</span> About Me
+                </a>
+
+                <a asp-page="/Education" class="menu-link">
+                    <span>🎓</span> Education
+                </a>
+
+                <a asp-page="/Skills" class="menu-link">
+                    <span>✧</span> Skills
+                </a>
+
+                <a asp-page="/Portfolio" class="menu-link">
+                    <span>▣</span> Portfolio
+                </a>
+
+                <a asp-page="/Languages" class="menu-link">
+                    <span>文</span> Languages
+                </a>
+
+                <a asp-page="/Contact" class="menu-link">
+                    <span>✉</span> Contact
+                </a>
+
+            </nav>
+
+            <div class="menu-label collection-label">MY COLLECTION</div>
+
+            <div class="sidebar-info">
+                <div>♥ Favorites</div>
+                <div>◷ My Journey</div>
+            </div>
+
+            <div class="sidebar-profile">
+                <div class="mini-avatar">LL</div>
+
+                <div>
+                    <strong>Lawrence Langit</strong>
+                    <small>IT Student</small>
+                </div>
+            </div>
+
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <header class="topbar">
+
+                <div class="topbar-left">
+                    <span class="status-dot"></span>
+                    <span>PERSONAL PORTFOLIO</span>
+                </div>
+
+                <div class="topbar-right">
+                    <span class="online-dot"></span>
+                    <span>Welcome, Lawrence</span>
+                </div>
+
+            </header>
+
+            <section class="page-content">
+                @RenderBody()
+            </section>
+
+            <footer class="main-footer">
+                <span>© 2026 Lawrence Langit</span>
+                <span>Designed with passion and creativity.</span>
+            </footer>
+
+        </main>
+
+    </div>
+
+    @await RenderSectionAsync("Scripts", required: false)
+
+</body>
+</html>

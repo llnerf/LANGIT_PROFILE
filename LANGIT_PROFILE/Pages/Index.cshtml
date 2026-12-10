@@ -1,0 +1,310 @@
+﻿@page
+@model IndexModel
+
+@{
+    ViewData["Title"] = "Home";
+}
+
+<!-- HERO SECTION -->
+<section class="home-hero">
+
+    <div class="hero-glow"></div>
+
+    <div class="hero-profile">
+
+        <div class="profile-image-wrapper">
+            <img src="~/images/lan.jpg"
+                 alt="Lawrence Langit"
+                 class="hero-profile-image"
+                 onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';" />
+
+            <div class="profile-fallback">LL</div>
+        </div>
+
+        <div class="hero-text">
+
+            <span class="hero-label">
+                <span class="online-dot"></span>
+                PERSONAL PORTFOLIO
+            </span>
+
+            <h1>
+                Hi, I'm <span>Lawrence Langit</span>
+            </h1>
+
+            <h2>
+                I'm an <span id="typing-text">IT Student</span>
+                <span class="typing-cursor">|</span>
+            </h2>
+
+            <p>
+                I create, explore, and develop digital experiences.
+                Passionate about programming, technology, and
+                building creative solutions through innovation.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a asp-page="/Portfolio" class="neon-button">
+                    View My Work →
+                </a>
+
+                <a href="~/files/Lawrence-CV.pdf"
+                   class="outline-button"
+                   target="_blank">
+                    Download CV ↓
+                </a>
+
+            </div>
+
+            <div class="hero-social">
+                <span>PHILIPPINES</span>
+                <span class="social-divider">|</span>
+                <span>INFORMATION TECHNOLOGY</span>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="hero-decoration decoration-one"></div>
+    <div class="hero-decoration decoration-two"></div>
+
+</section>
+
+
+<!-- WELCOME SECTION -->
+<section class="welcome-section">
+
+    <div class="section-heading">
+        <div>
+            <span class="section-subtitle">DISCOVER MY WORLD</span>
+            <h2>Welcome to My Space</h2>
+            <p>Explore my background, skills, education, and projects.</p>
+        </div>
+
+        <span class="section-tag">PROFILE OVERVIEW</span>
+    </div>
+
+
+    <div class="feature-grid">
+
+        <!-- ABOUT -->
+        <a asp-page="/About" class="feature-card">
+
+            <div class="feature-icon">♙</div>
+
+            <div class="feature-number">01</div>
+
+            <h3>About Me</h3>
+
+            <p>
+                Discover my personality, background,
+                interests, and personal goals.
+            </p>
+
+            <span class="feature-link">Explore More →</span>
+
+        </a>
+
+
+        <!-- EDUCATION -->
+        <a asp-page="/Education" class="feature-card">
+
+            <div class="feature-icon">🎓</div>
+
+            <div class="feature-number">02</div>
+
+            <h3>Education</h3>
+
+            <p>
+                Explore my academic journey at
+                Asian College of Technology.
+            </p>
+
+            <span class="feature-link">Explore More →</span>
+
+        </a>
+
+
+        <!-- SKILLS -->
+        <a asp-page="/Skills" class="feature-card">
+
+            <div class="feature-icon">✧</div>
+
+            <div class="feature-number">03</div>
+
+            <h3>My Skills</h3>
+
+            <p>
+                Discover my technical knowledge,
+                programming skills, and abilities.
+            </p>
+
+            <span class="feature-link">Explore More →</span>
+
+        </a>
+
+
+        <!-- PORTFOLIO -->
+        <a asp-page="/Portfolio" class="feature-card">
+
+            <div class="feature-icon">▣</div>
+
+            <div class="feature-number">04</div>
+
+            <h3>Portfolio</h3>
+
+            <p>
+                View my creative works, applications,
+                and development projects.
+            </p>
+
+            <span class="feature-link">Explore More →</span>
+
+        </a>
+
+
+        <!-- LANGUAGES -->
+        <a asp-page="/Languages" class="feature-card">
+
+            <div class="feature-icon">文</div>
+
+            <div class="feature-number">05</div>
+
+            <h3>Languages</h3>
+
+            <p>
+                Learn about the languages I speak
+                and use in communication.
+            </p>
+
+            <span class="feature-link">Explore More →</span>
+
+        </a>
+
+
+        <!-- CONTACT -->
+        <a asp-page="/Contact" class="feature-card">
+
+            <div class="feature-icon">✉</div>
+
+            <div class="feature-number">06</div>
+
+            <h3>Contact Me</h3>
+
+            <p>
+                Connect with me for collaboration,
+                opportunities, and communication.
+            </p>
+
+            <span class="feature-link">Explore More →</span>
+
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- PROFILE STATISTICS -->
+<section class="statistics-section">
+
+    <div class="stat-card">
+        <span class="stat-icon">🎓</span>
+        <h2>IT</h2>
+        <p>Academic Program</p>
+    </div>
+
+    <div class="stat-card">
+        <span class="stat-icon">💻</span>
+        <h2>Development</h2>
+        <p>Field of Interest</p>
+    </div>
+
+    <div class="stat-card">
+        <span class="stat-icon">🚀</span>
+        <h2>Creative</h2>
+        <p>Mindset</p>
+    </div>
+
+    <div class="stat-card">
+        <span class="stat-icon">🌐</span>
+        <h2>Technology</h2>
+        <p>Passion</p>
+    </div>
+
+</section>
+
+
+<!-- QUOTE SECTION -->
+<section class="quote-section">
+
+    <div class="quote-symbol">“</div>
+
+    <h2>Dream. Code. Create.</h2>
+
+    <p>
+        Every great application begins with an idea.
+        Keep learning, keep building, and never stop improving.
+    </p>
+
+    <span>— Lawrence Langit</span>
+
+</section>
+
+
+@section Scripts {
+
+    <script>
+        const typingElement = document.getElementById("typing-text");
+
+        const words = [
+            "IT Student",
+            "Future Developer",
+            "Technology Enthusiast",
+            "Creative Thinker"
+        ];
+
+        let wordIndex = 0;
+        let letterIndex = 0;
+        let deleting = false;
+
+        function typeEffect() {
+
+            const currentWord = words[wordIndex];
+
+            if (!deleting) {
+
+                typingElement.textContent =
+                    currentWord.substring(0, letterIndex + 1);
+
+                letterIndex++;
+
+                if (letterIndex === currentWord.length) {
+                    deleting = true;
+                    setTimeout(typeEffect, 1200);
+                    return;
+                }
+
+            } else {
+
+                typingElement.textContent =
+                    currentWord.substring(0, letterIndex - 1);
+
+                letterIndex--;
+
+                if (letterIndex === 0) {
+                    deleting = false;
+                    wordIndex = (wordIndex + 1) % words.length;
+                }
+
+            }
+
+            setTimeout(typeEffect, deleting ? 50 : 100);
+        }
+
+        typeEffect();
+    </script>
+
+}

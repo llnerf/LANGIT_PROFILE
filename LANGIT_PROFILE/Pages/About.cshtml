@@ -1,0 +1,308 @@
+﻿@page
+@model LANGIT_PROFILE.Pages.AboutModel
+
+@{
+    ViewData["Title"] = "About Me";
+}
+
+<div class="page-heading">
+    <span class="about-subtitle">GET TO KNOW ME</span>
+    <h1>About <span class="gradient-text">Me</span></h1>
+    <p>A little introduction about who I am and what I do.</p>
+</div>
+
+<!-- ABOUT HERO -->
+
+<section class="about-hero glass-card">
+
+    <div class="about-photo-container">
+        <img src="~/images/lan.jpg"
+             alt="Lawrence Langit"
+             class="about-photo"
+             onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';" />
+
+        <div class="about-photo-fallback">LL</div>
+    </div>
+
+    <div class="about-introduction">
+
+        <span class="about-label">HELLO, WORLD! 👋</span>
+
+        <h2>I'm Lawrence Langit</h2>
+
+        <h3>Information Technology Student</h3>
+
+        <p>
+            Welcome to my personal space! I am an Information Technology
+            student who enjoys exploring technology, learning programming,
+            and developing creative digital solutions.
+        </p>
+
+        <p>
+            I believe that every challenge is an opportunity to learn
+            something new. I continuously work on improving my skills
+            and expanding my knowledge in the world of technology.
+        </p>
+
+        <div class="about-tags">
+            <span>Technology</span>
+            <span>Programming</span>
+            <span>Creativity</span>
+            <span>Learning</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PERSONAL INFORMATION -->
+
+<section class="about-section">
+
+    <div class="about-section-heading">
+        <span>01 / PERSONAL DETAILS</span>
+        <h2>Personal Information</h2>
+    </div>
+
+    <div class="personal-info-grid">
+
+        <div class="info-card glass-card">
+            <span class="info-icon">👤</span>
+            <small>FULL NAME</small>
+            <h3>Lawrence Langit</h3>
+        </div>
+
+        <div class="info-card glass-card">
+            <span class="info-icon">🎓</span>
+            <small>COURSE</small>
+            <h3>BS Information Technology</h3>
+        </div>
+
+        <div class="info-card glass-card">
+            <span class="info-icon">🏫</span>
+            <small>SCHOOL</small>
+            <h3>Asian College of Technology</h3>
+        </div>
+
+        <div class="info-card glass-card">
+            <span class="info-icon">💻</span>
+            <small>FIELD</small>
+            <h3>Information Technology</h3>
+        </div>
+
+        <div class="info-card glass-card">
+            <span class="info-icon">🌏</span>
+            <small>COUNTRY</small>
+            <h3>Philippines</h3>
+        </div>
+
+        <div class="info-card glass-card">
+            <span class="info-icon">🚀</span>
+            <small>CAREER INTEREST</small>
+            <h3>Software Development</h3>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- BIOGRAPHY -->
+
+<section class="about-section">
+
+    <div class="about-section-heading">
+        <span>02 / MY STORY</span>
+        <h2>My Biography</h2>
+    </div>
+
+    <div class="biography-card glass-card">
+
+        <div class="biography-icon">✦</div>
+
+        <div>
+            <h3>My Journey in Technology</h3>
+
+            <p>
+                My journey in Information Technology is about discovering
+                how technology can solve problems and make everyday tasks
+                easier. Through my studies and personal projects, I have
+                been exploring programming, web development, application
+                development, and database management.
+            </p>
+
+            <p>
+                I enjoy experimenting with new ideas, designing user
+                interfaces, and turning concepts into working applications.
+                Each project gives me an opportunity to practice my skills
+                and learn from new challenges.
+            </p>
+
+            <p>
+                My goal is to continue growing as an IT professional,
+                gain practical experience, and create useful and meaningful
+                technology solutions.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- HOBBIES AND INTERESTS -->
+
+<section class="about-section">
+
+    <div class="about-section-heading">
+        <span>03 / WHAT I ENJOY</span>
+        <h2>My Interests & Hobbies</h2>
+    </div>
+
+    <div class="interest-grid">
+
+        <div class="interest-card glass-card">
+            <div>💻</div>
+            <h3>Coding</h3>
+            <p>Exploring programming and building applications.</p>
+        </div>
+
+        <div class="interest-card glass-card">
+            <div>🎨</div>
+            <h3>UI Design</h3>
+            <p>Creating attractive and user-friendly interfaces.</p>
+        </div>
+
+        <div class="interest-card glass-card">
+            <div>🎮</div>
+            <h3>Gaming</h3>
+            <p>Enjoying interactive games and digital experiences.</p>
+        </div>
+
+        <div class="interest-card glass-card">
+            <div>🌐</div>
+            <h3>Technology</h3>
+            <p>Discovering new technologies and innovations.</p>
+        </div>
+
+        <div class="interest-card glass-card">
+            <div>📚</div>
+            <h3>Learning</h3>
+            <p>Developing knowledge and improving my abilities.</p>
+        </div>
+
+        <div class="interest-card glass-card">
+            <div>🚀</div>
+            <h3>Creating</h3>
+            <p>Turning creative ideas into digital projects.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CAREER OBJECTIVES -->
+
+<section class="about-section">
+
+    <div class="about-section-heading">
+        <span>04 / MY FUTURE</span>
+        <h2>Career Objectives</h2>
+    </div>
+
+    <div class="objective-card glass-card">
+
+        <div class="objective-icon">🎯</div>
+
+        <div>
+            <h3>My Professional Goals</h3>
+
+            <p>
+                My objective is to become a skilled IT professional
+                with strong knowledge in software and application
+                development.
+            </p>
+
+            <ul>
+                <li>Improve my programming and problem-solving skills.</li>
+                <li>Develop useful and innovative applications.</li>
+                <li>Gain experience through real-world projects.</li>
+                <li>Explore modern software development technologies.</li>
+                <li>Continue learning and growing professionally.</li>
+            </ul>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PERSONAL QUALITIES -->
+
+<section class="about-section">
+
+    <div class="about-section-heading">
+        <span>05 / MY CHARACTER</span>
+        <h2>Personal Qualities</h2>
+    </div>
+
+    <div class="quality-grid">
+
+        <div class="quality-item">
+            <span>01</span>
+            <div>
+                <h3>Creative</h3>
+                <p>I enjoy developing ideas and exploring different solutions.</p>
+            </div>
+        </div>
+
+        <div class="quality-item">
+            <span>02</span>
+            <div>
+                <h3>Curious</h3>
+                <p>I enjoy discovering how things work and learning new skills.</p>
+            </div>
+        </div>
+
+        <div class="quality-item">
+            <span>03</span>
+            <div>
+                <h3>Adaptable</h3>
+                <p>I am willing to explore new tools and technologies.</p>
+            </div>
+        </div>
+
+        <div class="quality-item">
+            <span>04</span>
+            <div>
+                <h3>Goal-Oriented</h3>
+                <p>I focus on improving myself and achieving my goals.</p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CLOSING MESSAGE -->
+
+<section class="about-closing glass-card">
+
+    <span>MY PERSONAL MOTTO</span>
+
+    <h2>Keep Learning. Keep Creating.</h2>
+
+    <p>
+        Every step forward is progress. Every challenge is a lesson.
+        Every idea is a chance to create something meaningful.
+    </p>
+
+    <a asp-page="/Contact" class="neon-button">
+        Let's Connect →
+    </a>
+
+</section>
